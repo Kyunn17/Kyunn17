@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate GitHub Stats & Snake
 
 on:
   schedule:
@@ -30,7 +30,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publish snake SVGs to output branch
+      - name: Generate GitHub stats, top languages, and activity graph SVGs
+        run: python3 scripts/generate_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          OUT_DIR: dist
+
+      - name: Publish generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

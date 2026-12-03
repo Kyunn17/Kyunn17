@@ -114,8 +114,8 @@ Space-themed personal portfolio featuring an interactive, draggable 360° techno
 ## GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kyunn17&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=f7f6f2&text_color=cbd5e1&icon_color=8fa6c4&ring_color=687c99&border_color=263244&border_radius=12" alt="Kyunn17 GitHub Stats and Rank" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kyunn17&layout=compact&langs_count=6&bg_color=0d1117&title_color=f7f6f2&text_color=cbd5e1&border_color=263244&border_radius=12" alt="Kyunn17 Top Languages" />
+  <img height="185" src="https://raw.githubusercontent.com/Kyunn17/Kyunn17/output/github-stats.svg" alt="Kyunn17 GitHub Stats" />
+  <img height="185" src="https://raw.githubusercontent.com/Kyunn17/Kyunn17/output/top-langs.svg" alt="Kyunn17 Most Used Languages" />
 </p>
 
 <p align="center">
@@ -123,7 +123,7 @@ Space-themed personal portfolio featuring an interactive, draggable 360° techno
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kyunn17&bg_color=0d1117&color=94a3b8&title_color=f7f6f2&line=687c99&point=34d399&area=true&area_color=687c99&border_color=263244&radius=12&custom_title=Contribution%20Activity" alt="Kyunn17 GitHub Contribution Activity Graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/Kyunn17/Kyunn17/output/activity-graph.svg" alt="Kyunn17 GitHub Contribution Activity Graph" />
 </p>
 
 <p align="center">
